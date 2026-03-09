@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Reparaciones Roberto | Service de Lavarropas y Línea Blanca</title>
+
+<meta name="description" content="Servicio técnico de lavarropas, heladeras y electrodomésticos. Reparaciones Roberto. Atención rápida y garantía.">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f6fb;
+color:#333;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(135deg,#16222A,#3A6073);
+color:white;
+text-align:center;
+padding:70px 20px;
+animation:fadein 1.5s;
+}
+
+header h1{
+font-size:48px;
+}
+
+header p{
+margin-top:10px;
+font-size:18px;
+opacity:0.9;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:50px 0;
+}
+
+/* SERVICIOS */
+
+.servicios{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* GALERIA */
+
+.galeria{
+margin-top:60px;
+}
+
+.galeria h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.grid img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.grid img:hover{
+transform:scale(1.05);
+}
+
+/* MODAL IMAGEN */
+
+.modal{
+display:none;
+position:fixed;
+z-index:1000;
+padding-top:100px;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.9);
+}
+
+.modal img{
+margin:auto;
+display:block;
+width:80%;
+max-width:700px;
+}
+
+/* OPINIONES */
+
+.opiniones{
+margin-top:70px;
+text-align:center;
+}
+
+.testimonios{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.testimonio{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* BOTON WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25D366;
+color:white;
+font-size:18px;
+padding:15px 22px;
+border-radius:40px;
+text-decoration:none;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+transition:0.3s;
+}
+
+.whatsapp:hover{
+transform:scale(1.1);
+background:#1ebe5d;
+}
+
+/* FOOTER */
+
+footer{
+margin-top:60px;
+background:#16222A;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+/* ANIMACION */
+
+@keyframes fadein{
+from{opacity:0}
+to{opacity:1}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Reparaciones Roberto</h1>
+<p>Servicio técnico especializado en lavarropas y electrodomésticos de línea blanca</p>
+
+</header>
+
+
+<div class="container">
+
+<section class="servicios">
+
+<div class="card">
+<h3>Reparación de Lavarropas</h3>
+<p>Service completo de lavarropas automáticos y semiautomáticos.</p>
+</div>
+
+<div class="card">
+<h3>Heladeras</h3>
+<p>Reparación, mantenimiento y carga de gas.</p>
+</div>
+
+<div class="card">
+<h3>Hornos y Cocinas</h3>
+<p>Diagnóstico y reparación de hornos eléctricos.</p>
+</div>
+
+<div class="card">
+<h3>Mantenimiento</h3>
+<p>Revisión y reparación de electrodomésticos de línea blanca.</p>
+</div>
+
+</section>
+
+
+<section class="galeria">
+
+<h2>Trabajos Que Realizamos</h2>
+
+<div class="grid">
+
+<img src="2121.jpg" >
+<img src="12222.jpg" >
+<img src="lava3.jpg" >
+
+
+</div>
+
+</section>
+
+
+<section class="opiniones">
+
+<h2>Opiniones de Clientes</h2>
+
+<div class="testimonios">
+
+<div class="testimonio">
+⭐️⭐️⭐️⭐️⭐️  
+<p>"Me arregló el lavarropas en el día. Muy recomendable."</p>
+<b>- Carlos M.</b>
+</div>
+
+<div class="testimonio">
+⭐️⭐️⭐️⭐️⭐️  
+<p>"Excelente servicio y muy responsable."</p>
+<b>- Laura G.</b>
+</div>
+
+<div class="testimonio">
+⭐️⭐️⭐️⭐️⭐️  
+<p>"Buen precio y solución rápida."</p>
+<b>- Miguel R.</b>
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+
+<!-- MODAL IMAGEN -->
+
+<div id="modal" class="modal" onclick="cerrar()">
+<img id="imgGrande">
+</div>
+
+
+<!-- BOTON WHATSAPP -->
+
+<a class="whatsapp"
+href="https://wa.me/541154727740?text=En%20que%20podemos%20ayudarte"
+target="_blank">
+
+WhatsApp
+
+</a>
+
+
+<footer>
+
+© 2026 Reparaciones Roberto | Servicio técnico de línea blanca
+
+</footer>
+
+
+<script>
+
+function abrir(img){
+
+document.getElementById("modal").style.display="block"
+document.getElementById("imgGrande").src=img.src
+
+}
+
+function cerrar(){
+
+document.getElementById("modal").style.display="none"
+
+}
+
+</script>
+
+</body>
+</html>
